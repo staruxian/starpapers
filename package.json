@@ -1,0 +1,21 @@
+{
+  "name": "past",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "main": "main.ts",
+  "scripts": {
+    "start": "bun run build && electron .",
+    "build": "bun build main.ts --outdir . --target node"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "electron": "^39.2.7"
+  }
+}
